@@ -45,6 +45,10 @@ a:visited {
     color: #A00032;
 }
 
+a {
+    overflow-wrap: break-word;
+}
+
 img {
     width: 100%;
     max-width: 350px;

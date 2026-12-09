@@ -91,7 +91,7 @@ The Work Breakdown Structure (WBS) identifies the project deliverables and break
 
 #### Published Website
 - GitHub Pages
-   - Configure GitHub Pages
+   - Configure GitHub Pages.
    - Publish the website.
 - Final Verification
    - Test both web pages.

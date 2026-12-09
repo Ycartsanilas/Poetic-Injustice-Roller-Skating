@@ -4,13 +4,13 @@
 Poetic Injustice - Roller Skating
 
 ## Project Purpose
-The purpose of this project is to create a website that encourages others to take an interest in roller skating.  Through sharing my passion and personal experiences, I hope to inspire others to explore roller skating as a recreational activity that promotes mental and physical wellness, as well as personal fullfillment.
+The purpose of this project is to create a website that encourages others to take an interest in roller skating.  Through sharing my passion and personal experiences, I hope to inspire others to explore roller skating as a recreational activity that promotes mental and physical wellness, as well as personal fulfillment.
 
 ## Description
 This project will consist of a two-page website dedicated to roller skating as a recreational activity and a sport that requires speed, agility, and precision.  My intended audience will include beginner skaters, individuals who skated as children and wish to return to the hobby, and anyone interested in incorporating roller skating into their fitness routine.
 
 ## Desired Results
-- **Home Page (index.html):** Introduce roller skating as both a recreational activity and a sport, discuss its physical and mental benefits, as well as personal fullfillment, and encourage beginner and returning skaters to pursue the hobby.
+- **Home Page (index.html):** Introduce roller skating as both a recreational activity and a sport, discuss its physical and mental benefits, as well as personal fulfillment, and encourage beginner and returning skaters to pursue the hobby.
 - **About Page (about.html):** Share my personal skating journey, how my perception of roller skating has evolved, and offer encouragement to beginner and returning skaters.
 - **Images:** Include personal roller skating photos on both web pages to enhance the visual presentation and support the website's content.
 - **Navigation:** Include functioning links between the homepage and the about page.
@@ -55,7 +55,7 @@ The budget for this project is $0. I do not anticipate any additional expenses s
 ## Acceptance Criteria
 My instructor will be responsible for reviewing and approving the final project based on the established requirements and grading rubric after I submit my final project.
 
-- Verify that both web pages load correctly on GitHub pages.
+- Verify that both web pages load correctly on GitHub Pages.
 - Verify that navigation links work in both directions.
 - Verify that the external stylesheet applies consistent styling to both pages.
 - Verify that all links in README.md work correctly.
